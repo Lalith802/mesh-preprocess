@@ -1,0 +1,8 @@
+cat > mesh-preprocess/requirements.txt <<'REQ'
+numpy
+trimesh
+scikit-learn
+matplotlib
+pandas
+tqdm
+REQ
